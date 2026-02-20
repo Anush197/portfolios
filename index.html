@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <div class="logo">My<span>Portfolio</span></div>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+          <span class="icon">🌙</span>
+          <span class="label">Dark</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <div>
+            <p class="eyebrow">Frontend Developer</p>
+            <h1>Hi, I'm <span class="accent">Anush Gupta</span>.</h1>
+            <p class="subtitle">
+              I am a passionate learner . I build webseite using basic frontend technologies .
+            </p>
+            <div class="hero-actions">
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-avatar">AG</div>
+            <ul class="hero-meta">
+              <li><span>Location</span><strong>Shivpuri</strong></li>
+              <li><span>Focus</span><strong>Frontend / UI</strong></li>
+              <li><span>Currently</span><strong>Open to work</strong></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2>About</h2>
+          <p class="section-intro">
+            I'm a  betch first year student at MANIT , a frontend developer who enjoys turning ideas into interactive experiences.
+            I care about pixel-perfect design and writing maintainable code.I love the instant satisfaction of seeing code transform
+            into a living, breathing interface.
+          </p>
+          <div class="grid two-col">
+            <div>
+              <h3>What I do</h3>
+              <ul class="list">
+                <li>Accessible and semantic HTML</li>
+                <li>CSS</li>
+                 </ul>
+                 <p>Apart from these also have knowledge of : </p>
+                <ul class="list1">
+                <li>C programming language</li>
+                <li>C++</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Tech I like</h3>
+              <ul class="chips">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>DSA</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section alt">
+        <div class="container">
+          <h2>Skills </h2>
+          <article class="card">
+            <h3>Frontend</h3>
+            <p>Basic frontend skills using HTML and CSS.</p>
+            <ul class="list small">
+              <li>Semantic HTML structure</li>
+              <li>Clean, responsive CSS layouts</li>
+              <li>Simple, accessible pages</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt">
+        <div class="container">
+          <h2>Contact</h2>
+          <p class="section-intro">
+            Want to collaborate or have a project in mind? Reach out and I'll get back to you.
+          </p>
+          <div class="grid two-col contact-grid">
+            <div>
+              <ul class="contact-list">
+                <li>
+                  <span>Email</span>
+                  <a href="anushgupta197@gmail.com">anushgupta197@gmail.com</a>
+                </li>
+                <li>
+                  <span>Contact number </span>
+                  <p 
+                    >9425136559</p>
+                  
+                </li>
+                <li>
+                  <span>LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/anush-gupta-93293b386" target="_blank" rel="noreferrer"
+                    >https://www.linkedin.com/in/anush-gupta-93293b386</a
+                  >
+                </li>
+              </ul>
+            </div>
+            
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Anush Gupta. Built with basic frontend skills.</p>
+        <p class="footer-note">Thankyou.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
